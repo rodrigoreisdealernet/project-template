@@ -1,6 +1,6 @@
 # Engineering health dashboard
 
-Generated: 2026-12-17 10:32Z
+Generated: 2026-12-17 10:46Z
 
 ## CI suites
 
@@ -29,7 +29,7 @@ Generated: 2026-12-17 10:32Z
 | Workflow | Last run | Outcome | Metrics |
 |---|---|---|---|
 | `validate-dsl-definitions` | 2026-06-25 00:11Z | 🟠 error | failed_jobs=0, skipped_jobs=0 |
-| `code-quality` | 2026-12-16 15:03Z | ❌ failed | failed_jobs=1, skipped_jobs=0 |
+| `code-quality` | 2026-12-17 10:46Z | ❌ failed | failed_jobs=1, skipped_jobs=0 |
 
 ## Security & audits
 
