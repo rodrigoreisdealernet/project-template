@@ -1,6 +1,6 @@
 # Engineering health dashboard
 
-Generated: 2026-12-25 14:48Z
+Generated: 2026-12-25 16:51Z
 
 ## CI suites
 
@@ -22,7 +22,7 @@ Generated: 2026-12-25 14:48Z
 
 | Env×Cloud | Last deployed | SHA | Outcome | Pass 7d | Staleness |
 |---|---|---|---|---:|---|
-| `dev-azure` | 2026-06-25 02:19Z | `a99f152` | ⏭️ skipped | 0% (11) | 4404h |
+| `dev-azure` | 2026-06-25 02:19Z | `a99f152` | ⏭️ skipped | 0% (11) | 4407h |
 
 ## Code quality
 
