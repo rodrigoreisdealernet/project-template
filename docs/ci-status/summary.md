@@ -1,6 +1,6 @@
 # Engineering health dashboard
 
-Generated: 2026-12-28 14:59Z
+Generated: 2026-12-28 15:48Z
 
 ## CI suites
 
@@ -35,7 +35,7 @@ Generated: 2026-12-28 14:59Z
 
 | Workflow | Last run | Outcome | Finding count |
 |---|---|---|---:|
-| `architecture-audit` | 2026-12-27 12:48Z | ✅ passed | 0 |
+| `architecture-audit` | 2026-12-28 15:48Z | ✅ passed | 0 |
 | `audit-cis-kubernetes` | 2026-12-27 22:44Z | 🟠 error | 0 |
 | `audit-azure-security` | 2026-12-28 00:05Z | 🟠 error | 0 |
 
