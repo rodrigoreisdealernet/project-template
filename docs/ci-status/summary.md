@@ -1,6 +1,6 @@
 # Engineering health dashboard
 
-Generated: 2026-12-29 18:03Z
+Generated: 2026-12-29 19:08Z
 
 ## CI suites
 
@@ -22,7 +22,7 @@ Generated: 2026-12-29 18:03Z
 
 | Env×Cloud | Last deployed | SHA | Outcome | Pass 7d | Staleness |
 |---|---|---|---|---:|---|
-| `dev-azure` | 2026-06-25 02:19Z | `a99f152` | ⏭️ skipped | 0% (11) | 4504h |
+| `dev-azure` | 2026-06-25 02:19Z | `a99f152` | ⏭️ skipped | 0% (11) | 4505h |
 
 ## Code quality
 
@@ -44,7 +44,7 @@ Generated: 2026-12-29 18:03Z
 | Workflow | Last run | Outcome |
 |---|---|---|
 | `pipeline-daily` | 2026-12-29 14:07Z | ✅ passed |
-| `monitor-actions` | 2026-12-29 11:39Z | ✅ passed |
+| `monitor-actions` | 2026-12-29 19:07Z | ✅ passed |
 | `validate-dsl-definitions` | 2026-06-25 00:11Z | 🟠 error |
 | `validate-ontology` | — | — |
 
